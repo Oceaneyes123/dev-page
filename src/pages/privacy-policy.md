@@ -1,5 +1,6 @@
 ---
-layout: ../layouts/PrivacyPolicyLayout.astro
+layout: ../layouts/PolicyLayout.astro
+title: Privacy Policy
 ---
 # Privacy Policy
 
